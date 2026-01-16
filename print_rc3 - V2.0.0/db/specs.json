@@ -1,0 +1,42 @@
+{
+    "1": {
+        "name": "WPS小票",
+        "width": 60,
+        "height": 40,
+        "orientation": "纵向",
+        "margin_top": 10,
+        "margin_bottom": 10,
+        "margin_left": 10,
+        "margin_right": 10
+    },
+    "2": {
+        "name": "A4标准",
+        "width": 210,
+        "height": 297,
+        "orientation": "纵向",
+        "margin_top": 10,
+        "margin_bottom": 10,
+        "margin_left": 10,
+        "margin_right": 10
+    },
+    "3": {
+        "name": "快驴打印",
+        "width": 70,
+        "height": 70,
+        "orientation": "纵向",
+        "margin_top": 10,
+        "margin_bottom": 10,
+        "margin_left": 10,
+        "margin_right": 10
+    },
+    "4": {
+        "name": "快驴发货2026-1-16",
+        "width": 70,
+        "height": 40,
+        "orientation": "横向",
+        "margin_top": 10,
+        "margin_bottom": 10,
+        "margin_left": 10,
+        "margin_right": 10
+    }
+}

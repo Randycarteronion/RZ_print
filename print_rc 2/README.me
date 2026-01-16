@@ -1,0 +1,24 @@
+由ran开发的依赖python3.6+的快捷打印控制助手
+快速配置启动请点击：quick_start.cmd
+预设规格支持
+第一次使用 请点击fix_problems.py
+
+quick_start.cmd作为正常启动选项 如果不成功 请点击quick——start.cmd2选项 
+quick_start3.cmd选项为支持自动启动打印主程序 建议后续使用直接点击quick_start3.cmd
+
+diagnose.cmd为环境诊断脚本 fix_auto_setup.cmd为修复脚本
+
+Wprint_matcher/
+├── main.py                 # 主程序入口
+├── core/                   # 核心模块
+│   ├── __init__.py
+│   ├── printer.py         # 打印功能模块
+│   └── specs.py           # 规格定义模块
+├── utils/                  # 工具模块
+│   ├── __init__.py
+│   ├── file_selector.py   # 文件选择器
+│   └── config_manager.py  # 配置管理器
+├── data/                  # 数据目录
+│   └── configs/          # 配置文件
+├── run.cmd               # Windows启动脚本
+└── requirements.txt      # 依赖文件

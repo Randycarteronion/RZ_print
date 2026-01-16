@@ -1,0 +1,43 @@
+@echo off
+REM 设置控制台代码页为中文GBK
+chcp 936 >nul
+title 打印参数快速匹配程序
+
+echo ========================================
+echo     打印参数快速匹配与打印程序
+echo ========================================
+
+REM 设置工作目录为脚本所在目录
+cd /d "%~dp0"
+
+echo 检查Python环境...
+python --version 2>nul
+if errorlevel 1 (
+    echo 错误: 未找到Python!
+    echo 请安装Python 3.6或更高版本
+    pause
+    exit /b 1
+)
+
+echo 检查Python版本...
+python -c "import sys; print('Python版本:', sys.version[:6])" 2>nul
+if errorlevel 1 (
+    echo 错误: Python版本检查失败
+    pause
+    exit /b 1
+)
+
+echo 检查必要目录...
+if not exist "data" mkdir data
+if not exist "data\configs" mkdir data\configs
+
+echo 正在启动程序...
+echo.
+
+python main.py
+
+echo.
+echo ========================================
+echo 程序已结束
+echo ========================================
+pause
